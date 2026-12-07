@@ -69,6 +69,7 @@ ROADMAP = [
         "0-Resources/3-Tutorials/mengyuan-llm-articles-index.md",
         "0-Resources/3-Tutorials/sebastian-raschka-blog.md",
         "0-Resources/3-Tutorials/ai-infra-odyssey.md",
+        "0-Resources/3-Tutorials/xhs-ai-infra-projects.md",
     ]},
     {"track": "LLM 原理与从零实现", "items": [
         "0-Resources/3-Tutorials/dive-into-deep-learning.md",
@@ -111,6 +112,7 @@ ROADMAP = [
     {"track": "Agent", "items": [
         "0-Resources/3-Tutorials/bojieli-ai-agent-book.md",
         "0-Resources/3-Tutorials/agent-learning-hub.md",
+        "0-Resources/3-Tutorials/cs2680-harvard.md",
     ]},
     {"track": "工具与可视化", "items": [
         "0-Resources/4-Tools-Frameworks/tiktokenizer.md",
@@ -396,7 +398,8 @@ SKILLTREE = {
         {"name": "AI Infra 全景", "items": [
             "0-Resources/3-Tutorials/ai-infra-nothing-new.md",
             "0-Resources/3-Tutorials/bojieli-ai-infra-book.md",
-            "0-Resources/3-Tutorials/ai-infra-odyssey.md"]},
+            "0-Resources/3-Tutorials/ai-infra-odyssey.md",
+            "0-Resources/3-Tutorials/xhs-ai-infra-projects.md"]},
         {"name": "路线与索引", "items": [
             "0-Resources/3-Tutorials/llm-algorithm-engineering-roadmap.md",
             "0-Resources/3-Tutorials/mengyuan-llm-articles-index.md",
@@ -459,7 +462,8 @@ SKILLTREE = {
             {"name": "Agent 原理", "items": [
                 "0-Resources/3-Tutorials/bojieli-ai-agent-book.md"]},
             {"name": "学习路线", "items": [
-                "0-Resources/3-Tutorials/agent-learning-hub.md"]},
+                "0-Resources/3-Tutorials/agent-learning-hub.md",
+                "0-Resources/3-Tutorials/cs2680-harvard.md"]},
         ]},
         {"name": "工具与可视化", "skills": [
             {"name": "模型可视化", "items": [

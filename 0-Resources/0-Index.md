@@ -44,6 +44,8 @@ _Empty — add your first paper!_
 | [Diy-LLM (Datawhale)](3-Tutorials/datawhale-diy-llm.md) | `#cs336 #llm #from-scratch #datawhale #chinese #tokenizer #moe #cuda #kernel #distributed-training #inference #alignment #grpo #course` | 2026-10-30 |
 | [zero-to-sglang (Datawhale × RadixArk)](3-Tutorials/zero-to-sglang.md) | `#sglang #inference #from-scratch #course #chinese #datawhale #llm #serving` | 2026-11-10 |
 | [AI Infra 大话西游 (Ringi)](3-Tutorials/ai-infra-odyssey.md) | `#ai-infra #llm #gpu #cuda #distributed-training #inference #tutorial #chinese #book #kernel #serving #optimization` | 2026-11-21 |
+| [AI Infra 开源项目清单 (小红书 linsq)](3-Tutorials/xhs-ai-infra-projects.md) | `#ai-infra #cuda #kernel #inference #gpu #llm #open-source #roadmap #chinese` | 2026-12-07 |
+| [CS2680 Modern AI Systems (Harvard)](3-Tutorials/cs2680-harvard.md) | `#course #ai-agent #llm #inference #serving #cuda #optimization #gpu #evaluation #harvard` | 2026-12-07 |
 
 ## Tools & Frameworks
 

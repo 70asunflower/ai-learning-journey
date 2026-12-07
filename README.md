@@ -45,7 +45,7 @@
 
 - 深度学习 — [Dive into Deep Learning](0-Resources/3-Tutorials/dive-into-deep-learning.md) · [强化学习直观理解 (VZstudio)](0-Resources/3-Tutorials/rl-intuitive-explanation-vzstudio.md)
 - 系统与体系结构 — [10 门"地狱级"CS 公开课](0-Resources/3-Tutorials/top-10-hell-level-cs-courses.md) · [MIT 6.5840 (原 6.824) 分布式系统](0-Resources/3-Tutorials/mit-65840-distributed-systems.md)
-- AI Infra 全景 — [AI Infra 其实没有多少新东西](0-Resources/3-Tutorials/ai-infra-nothing-new.md) · [深入理解 AI Infra](0-Resources/3-Tutorials/bojieli-ai-infra-book.md) · [AI Infra 大话西游 (Ringi)](0-Resources/3-Tutorials/ai-infra-odyssey.md)
+- AI Infra 全景 — [AI Infra 其实没有多少新东西](0-Resources/3-Tutorials/ai-infra-nothing-new.md) · [深入理解 AI Infra](0-Resources/3-Tutorials/bojieli-ai-infra-book.md) · [AI Infra 大话西游 (Ringi)](0-Resources/3-Tutorials/ai-infra-odyssey.md) · [AI Infra 开源项目清单 (小红书 linsq)](0-Resources/3-Tutorials/xhs-ai-infra-projects.md)
 - 路线与索引 — [LLM 算法与工程学习路线](0-Resources/3-Tutorials/llm-algorithm-engineering-roadmap.md) · [猛猿大模型技术文章导航](0-Resources/3-Tutorials/mengyuan-llm-articles-index.md) · [Sebastian Raschka Blog](0-Resources/3-Tutorials/sebastian-raschka-blog.md)
 
 **LLM 原理**
@@ -83,7 +83,7 @@
 **Agent**
 
 - Agent 原理 — [深入理解 AI Agent](0-Resources/3-Tutorials/bojieli-ai-agent-book.md)
-- 学习路线 — [Agent-Learning-Hub (Datawhale)](0-Resources/3-Tutorials/agent-learning-hub.md)
+- 学习路线 — [Agent-Learning-Hub (Datawhale)](0-Resources/3-Tutorials/agent-learning-hub.md) · [CS2680 Modern AI Systems (Harvard)](0-Resources/3-Tutorials/cs2680-harvard.md)
 
 **工具与可视化**
 
@@ -120,6 +120,7 @@
 - [猛猿大模型技术文章导航](0-Resources/3-Tutorials/mengyuan-llm-articles-index.md) — 知乎猛猿图解 LLM 系列总索引：训练并行/微调/RLHF/推理加速/扩散/多模态
 - [Sebastian Raschka Blog](0-Resources/3-Tutorials/sebastian-raschka-blog.md) — 深度学习、LLM、PyTorch 技术博客
 - [AI Infra 大话西游 (Ringi)](0-Resources/3-Tutorials/ai-infra-odyssey.md) — 大厂工程师 Ringi 的 AI Infra 全栈专栏：9 卷 44 讲 + 5 个 Capstone，三账本/算子/GPU 互联/分布式训练/推理/云原生
+- [AI Infra 开源项目清单 (小红书 linsq)](0-Resources/3-Tutorials/xhs-ai-infra-projects.md) — 小红书 linsq 整理的 AI Infra 开源项目导航：openmlsys/MLC 入门、FlashInfer、Marlin/DeepGEMM 量化算子与通信重叠
 
 **2. LLM 原理与从零实现**
 
@@ -168,6 +169,7 @@
 
 - [深入理解 AI Agent](0-Resources/3-Tutorials/bojieli-ai-agent-book.md) — 李博杰开源书 45k+★：Agent = LLM + 上下文 + 工具，Harness 工程才是竞争力
 - [Agent-Learning-Hub (Datawhale)](0-Resources/3-Tutorials/agent-learning-hub.md) — AI Agent 学习路线，2.9k⭐，8阶段+11项目，可执行清单
+- [CS2680 Modern AI Systems (Harvard)](0-Resources/3-Tutorials/cs2680-harvard.md) — Harvard 2026 秋研究生课：从 Agent Loop/上下文工程一路拆到 vLLM 式 Serving、KV Cache、投机解码与调度
 
 **8. 工具与可视化**
 
@@ -232,6 +234,8 @@
 - [Diy-LLM (Datawhale)](0-Resources/3-Tutorials/datawhale-diy-llm.md) — CS336 中文本土化实现课：16 章理论 + 6 个渐进代码作业，从手搓 tokenizer 到 GRPO
 - [zero-to-sglang (Datawhale × RadixArk)](0-Resources/3-Tutorials/zero-to-sglang.md) — Datawhale×RadixArk 联合出品推理引擎课：概念→手搓 mini-sglang→读 SGLang 源码→提 PR，中英双语
 - [AI Infra 大话西游 (Ringi)](0-Resources/3-Tutorials/ai-infra-odyssey.md) — 大厂工程师 Ringi 的 AI Infra 全栈专栏：9 卷 44 讲 + 5 个 Capstone，三账本/算子/GPU 互联/分布式训练/推理/云原生
+- [AI Infra 开源项目清单 (小红书 linsq)](0-Resources/3-Tutorials/xhs-ai-infra-projects.md) — 小红书 linsq 整理的 AI Infra 开源项目导航：openmlsys/MLC 入门、FlashInfer、Marlin/DeepGEMM 量化算子与通信重叠
+- [CS2680 Modern AI Systems (Harvard)](0-Resources/3-Tutorials/cs2680-harvard.md) — Harvard 2026 秋研究生课：从 Agent Loop/上下文工程一路拆到 vLLM 式 Serving、KV Cache、投机解码与调度
 - [📄 Tutorials Index](0-Resources/3-Tutorials/README.md)
 
 </details>
@@ -375,6 +379,8 @@ ai-learning-journey/
 
 | Date       | Content                                          |
 |------------|--------------------------------------------------|
+| 2026-12-07 | Added CS2680 Modern AI Systems (Harvard) — 14 周从 Agent Loop 拆到 Serving/KV Cache/投机解码，5 个贯穿作业 |
+| 2026-12-07 | Added AI Infra 开源项目清单 (小红书 linsq) — openmlsys/MLC 入门、FlashInfer、Marlin/DeepGEMM/Machete 量化算子导航 |
 | 2026-11-21 | Added AI Infra 大话西游 (Ringi) — 9 卷 44 讲 + 5 个 Capstone：三账本/GPU 互联/CUDA 算子/分布式训练/推理/云原生全栈专栏 |
 | 2026-11-14 | Added AIPerf (NVIDIA) — GenAI-Perf 官方继任者，底层重写的多进程推理压测工具：15+ 端点 / 泊松流量 / TTFT·ITL 分位数 / GPU 遥测 |
 | 2026-11-10 | Added zero-to-sglang (Datawhale × RadixArk) — 推理引擎课：概念→手搓 mini-sglang→读 SGLang 源码→提 PR（4 部分 20 章，中英双语） |

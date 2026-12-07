@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="802" viewBox="0 0 900 802" role="img" aria-label="学习地图：按学习顺序分轨列出全部资源" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">
-<rect width="900" height="802" rx="14" fill="#fcfcfb" stroke="#e6e6e4"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="840" viewBox="0 0 900 840" role="img" aria-label="学习地图：按学习顺序分轨列出全部资源" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">
+<rect width="900" height="840" rx="14" fill="#fcfcfb" stroke="#e6e6e4"/>
 <text x="26" y="42" font-size="17" font-weight="650" fill="#1c1c1c">学习地图</text>
-<text x="26" y="64" font-size="12.5" fill="#6b6b6b">按轨道分组，组内从左到右是建议阅读顺序 · 全部 42 份资源</text>
+<text x="26" y="64" font-size="12.5" fill="#6b6b6b">按轨道分组，组内从左到右是建议阅读顺序 · 全部 44 份资源</text>
 <line x1="26" y1="80" x2="874" y2="80" stroke="#efefec"/>
 <circle cx="31" cy="122.0" r="3.5" fill="#2f6df6"/>
 <text x="42" y="126.5" font-size="12.5" font-weight="600" fill="#1c1c1c">建立全局观</text>
@@ -33,159 +33,167 @@
 <circle cx="715.6" cy="160.0" r="7.5" fill="#2f6df6" fill-opacity="0.16"/>
 <text x="715.6" y="163.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#2f6df6">7</text>
 <text x="728.6" y="164.2" font-size="11.5" fill="#1c1c1c">AI Infra 大话西游</text>
-<circle cx="31" cy="214.0" r="3.5" fill="#0a7d3b"/>
-<text x="42" y="218.5" font-size="12.5" font-weight="600" fill="#1c1c1c">LLM 原理与从零实现</text>
-<rect x="188.0" y="200" width="185.5" height="28" rx="14" fill="#ffffff" stroke="#0a7d3b" stroke-opacity="0.45"/>
-<circle cx="203.0" cy="214.0" r="7.5" fill="#0a7d3b" fill-opacity="0.16"/>
-<text x="203.0" y="217.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0a7d3b">1</text>
-<text x="216.0" y="218.2" font-size="11.5" fill="#1c1c1c">Dive into Deep Learning</text>
-<rect x="381.5" y="200" width="135.4" height="28" rx="14" fill="#ffffff" stroke="#0a7d3b" stroke-opacity="0.45"/>
-<circle cx="396.5" cy="214.0" r="7.5" fill="#0a7d3b" fill-opacity="0.16"/>
-<text x="396.5" y="217.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0a7d3b">2</text>
-<text x="409.5" y="218.2" font-size="11.5" fill="#1c1c1c">CS336 中文通读本</text>
-<rect x="524.9" y="200" width="204.5" height="28" rx="14" fill="#ffffff" stroke="#0a7d3b" stroke-opacity="0.45"/>
-<circle cx="539.9" cy="214.0" r="7.5" fill="#0a7d3b" fill-opacity="0.16"/>
-<text x="539.9" y="217.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0a7d3b">3</text>
-<text x="552.9" y="218.2" font-size="11.5" fill="#1c1c1c">Build a LLM (From Scratch)</text>
-<rect x="188.0" y="238" width="160.2" height="28" rx="14" fill="#ffffff" stroke="#0a7d3b" stroke-opacity="0.45"/>
+<rect x="188.0" y="184" width="165.9" height="28" rx="14" fill="#ffffff" stroke="#2f6df6" stroke-opacity="0.45"/>
+<circle cx="203.0" cy="198.0" r="7.5" fill="#2f6df6" fill-opacity="0.16"/>
+<text x="203.0" y="201.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#2f6df6">8</text>
+<text x="216.0" y="202.2" font-size="11.5" fill="#1c1c1c">AI Infra 开源项目清单</text>
+<circle cx="31" cy="252.0" r="3.5" fill="#0a7d3b"/>
+<text x="42" y="256.5" font-size="12.5" font-weight="600" fill="#1c1c1c">LLM 原理与从零实现</text>
+<rect x="188.0" y="238" width="185.5" height="28" rx="14" fill="#ffffff" stroke="#0a7d3b" stroke-opacity="0.45"/>
 <circle cx="203.0" cy="252.0" r="7.5" fill="#0a7d3b" fill-opacity="0.16"/>
-<text x="203.0" y="255.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0a7d3b">4</text>
-<text x="216.0" y="256.2" font-size="11.5" fill="#1c1c1c">Diy-LLM (Datawhale)</text>
-<rect x="356.2" y="238" width="185.5" height="28" rx="14" fill="#ffffff" stroke="#0a7d3b" stroke-opacity="0.45"/>
-<circle cx="371.2" cy="252.0" r="7.5" fill="#0a7d3b" fill-opacity="0.16"/>
-<text x="371.2" y="255.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0a7d3b">5</text>
-<text x="384.2" y="256.2" font-size="11.5" fill="#1c1c1c">Build a Reasoning Model</text>
-<rect x="549.6" y="238" width="201.6" height="28" rx="14" fill="#ffffff" stroke="#0a7d3b" stroke-opacity="0.45"/>
-<circle cx="564.6" cy="252.0" r="7.5" fill="#0a7d3b" fill-opacity="0.16"/>
-<text x="564.6" y="255.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0a7d3b">6</text>
-<text x="577.6" y="256.2" font-size="11.5" fill="#1c1c1c">强化学习直观理解 (VZstudio)</text>
-<circle cx="31" cy="306.0" r="3.5" fill="#8250df"/>
-<text x="42" y="310.5" font-size="12.5" font-weight="600" fill="#1c1c1c">训练与分布式</text>
-<rect x="188.0" y="292" width="141.2" height="28" rx="14" fill="#ffffff" stroke="#8250df" stroke-opacity="0.45"/>
-<circle cx="203.0" cy="306.0" r="7.5" fill="#8250df" fill-opacity="0.16"/>
-<text x="203.0" y="309.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#8250df">1</text>
-<text x="216.0" y="310.2" font-size="11.5" fill="#1c1c1c">JAX Scaling Book</text>
-<rect x="337.2" y="292" width="191.8" height="28" rx="14" fill="#ffffff" stroke="#8250df" stroke-opacity="0.45"/>
-<circle cx="352.2" cy="306.0" r="7.5" fill="#8250df" fill-opacity="0.16"/>
-<text x="352.2" y="309.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#8250df">2</text>
-<text x="365.2" y="310.2" font-size="11.5" fill="#1c1c1c">The Ultra-Scale Playbook</text>
-<rect x="537.0" y="292" width="191.8" height="28" rx="14" fill="#ffffff" stroke="#8250df" stroke-opacity="0.45"/>
-<circle cx="552.0" cy="306.0" r="7.5" fill="#8250df" fill-opacity="0.16"/>
-<text x="552.0" y="309.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#8250df">3</text>
-<text x="565.0" y="310.2" font-size="11.5" fill="#1c1c1c">Machine Learning Systems</text>
-<rect x="188.0" y="330" width="167.1" height="28" rx="14" fill="#ffffff" stroke="#8250df" stroke-opacity="0.45"/>
+<text x="203.0" y="255.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0a7d3b">1</text>
+<text x="216.0" y="256.2" font-size="11.5" fill="#1c1c1c">Dive into Deep Learning</text>
+<rect x="381.5" y="238" width="135.4" height="28" rx="14" fill="#ffffff" stroke="#0a7d3b" stroke-opacity="0.45"/>
+<circle cx="396.5" cy="252.0" r="7.5" fill="#0a7d3b" fill-opacity="0.16"/>
+<text x="396.5" y="255.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0a7d3b">2</text>
+<text x="409.5" y="256.2" font-size="11.5" fill="#1c1c1c">CS336 中文通读本</text>
+<rect x="524.9" y="238" width="204.5" height="28" rx="14" fill="#ffffff" stroke="#0a7d3b" stroke-opacity="0.45"/>
+<circle cx="539.9" cy="252.0" r="7.5" fill="#0a7d3b" fill-opacity="0.16"/>
+<text x="539.9" y="255.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0a7d3b">3</text>
+<text x="552.9" y="256.2" font-size="11.5" fill="#1c1c1c">Build a LLM (From Scratch)</text>
+<rect x="188.0" y="276" width="160.2" height="28" rx="14" fill="#ffffff" stroke="#0a7d3b" stroke-opacity="0.45"/>
+<circle cx="203.0" cy="290.0" r="7.5" fill="#0a7d3b" fill-opacity="0.16"/>
+<text x="203.0" y="293.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0a7d3b">4</text>
+<text x="216.0" y="294.2" font-size="11.5" fill="#1c1c1c">Diy-LLM (Datawhale)</text>
+<rect x="356.2" y="276" width="185.5" height="28" rx="14" fill="#ffffff" stroke="#0a7d3b" stroke-opacity="0.45"/>
+<circle cx="371.2" cy="290.0" r="7.5" fill="#0a7d3b" fill-opacity="0.16"/>
+<text x="371.2" y="293.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0a7d3b">5</text>
+<text x="384.2" y="294.2" font-size="11.5" fill="#1c1c1c">Build a Reasoning Model</text>
+<rect x="549.6" y="276" width="201.6" height="28" rx="14" fill="#ffffff" stroke="#0a7d3b" stroke-opacity="0.45"/>
+<circle cx="564.6" cy="290.0" r="7.5" fill="#0a7d3b" fill-opacity="0.16"/>
+<text x="564.6" y="293.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0a7d3b">6</text>
+<text x="577.6" y="294.2" font-size="11.5" fill="#1c1c1c">强化学习直观理解 (VZstudio)</text>
+<circle cx="31" cy="344.0" r="3.5" fill="#8250df"/>
+<text x="42" y="348.5" font-size="12.5" font-weight="600" fill="#1c1c1c">训练与分布式</text>
+<rect x="188.0" y="330" width="141.2" height="28" rx="14" fill="#ffffff" stroke="#8250df" stroke-opacity="0.45"/>
 <circle cx="203.0" cy="344.0" r="7.5" fill="#8250df" fill-opacity="0.16"/>
-<text x="203.0" y="347.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#8250df">4</text>
-<text x="216.0" y="348.2" font-size="11.5" fill="#1c1c1c">MIT 6.5840 分布式系统</text>
-<circle cx="31" cy="398.0" r="3.5" fill="#d9730d"/>
-<text x="42" y="402.5" font-size="12.5" font-weight="600" fill="#1c1c1c">推理系统与部署</text>
-<rect x="188.0" y="384" width="143.5" height="28" rx="14" fill="#ffffff" stroke="#d9730d" stroke-opacity="0.45"/>
-<circle cx="203.0" cy="398.0" r="7.5" fill="#d9730d" fill-opacity="0.16"/>
-<text x="203.0" y="401.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#d9730d">1</text>
-<text x="216.0" y="402.2" font-size="11.5" fill="#1c1c1c">大模型推理系统入门</text>
-<rect x="339.5" y="384" width="179.2" height="28" rx="14" fill="#ffffff" stroke="#d9730d" stroke-opacity="0.45"/>
-<circle cx="354.5" cy="398.0" r="7.5" fill="#d9730d" fill-opacity="0.16"/>
-<text x="354.5" y="401.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#d9730d">2</text>
-<text x="367.5" y="402.2" font-size="11.5" fill="#1c1c1c">LLM Inference Handbook</text>
-<rect x="526.6" y="384" width="117.6" height="28" rx="14" fill="#ffffff" stroke="#d9730d" stroke-opacity="0.45"/>
-<circle cx="541.6" cy="398.0" r="7.5" fill="#d9730d" fill-opacity="0.16"/>
-<text x="541.6" y="401.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#d9730d">3</text>
-<text x="554.6" y="402.2" font-size="11.5" fill="#1c1c1c">vLLM 中文文档</text>
-<rect x="652.3" y="384" width="96.9" height="28" rx="14" fill="#ffffff" stroke="#d9730d" stroke-opacity="0.45"/>
-<circle cx="667.3" cy="398.0" r="7.5" fill="#d9730d" fill-opacity="0.16"/>
-<text x="667.3" y="401.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#d9730d">4</text>
-<text x="680.3" y="402.2" font-size="11.5" fill="#1c1c1c">nano-vllm</text>
-<rect x="757.2" y="384" width="109.6" height="28" rx="14" fill="#ffffff" stroke="#d9730d" stroke-opacity="0.45"/>
-<circle cx="772.2" cy="398.0" r="7.5" fill="#d9730d" fill-opacity="0.16"/>
-<text x="772.2" y="401.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#d9730d">5</text>
-<text x="785.2" y="402.2" font-size="11.5" fill="#1c1c1c">mini-sglang</text>
-<rect x="188.0" y="422" width="128.6" height="28" rx="14" fill="#ffffff" stroke="#d9730d" stroke-opacity="0.45"/>
+<text x="203.0" y="347.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#8250df">1</text>
+<text x="216.0" y="348.2" font-size="11.5" fill="#1c1c1c">JAX Scaling Book</text>
+<rect x="337.2" y="330" width="191.8" height="28" rx="14" fill="#ffffff" stroke="#8250df" stroke-opacity="0.45"/>
+<circle cx="352.2" cy="344.0" r="7.5" fill="#8250df" fill-opacity="0.16"/>
+<text x="352.2" y="347.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#8250df">2</text>
+<text x="365.2" y="348.2" font-size="11.5" fill="#1c1c1c">The Ultra-Scale Playbook</text>
+<rect x="537.0" y="330" width="191.8" height="28" rx="14" fill="#ffffff" stroke="#8250df" stroke-opacity="0.45"/>
+<circle cx="552.0" cy="344.0" r="7.5" fill="#8250df" fill-opacity="0.16"/>
+<text x="552.0" y="347.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#8250df">3</text>
+<text x="565.0" y="348.2" font-size="11.5" fill="#1c1c1c">Machine Learning Systems</text>
+<rect x="188.0" y="368" width="167.1" height="28" rx="14" fill="#ffffff" stroke="#8250df" stroke-opacity="0.45"/>
+<circle cx="203.0" cy="382.0" r="7.5" fill="#8250df" fill-opacity="0.16"/>
+<text x="203.0" y="385.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#8250df">4</text>
+<text x="216.0" y="386.2" font-size="11.5" fill="#1c1c1c">MIT 6.5840 分布式系统</text>
+<circle cx="31" cy="436.0" r="3.5" fill="#d9730d"/>
+<text x="42" y="440.5" font-size="12.5" font-weight="600" fill="#1c1c1c">推理系统与部署</text>
+<rect x="188.0" y="422" width="143.5" height="28" rx="14" fill="#ffffff" stroke="#d9730d" stroke-opacity="0.45"/>
 <circle cx="203.0" cy="436.0" r="7.5" fill="#d9730d" fill-opacity="0.16"/>
-<text x="203.0" y="439.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#d9730d">6</text>
-<text x="216.0" y="440.2" font-size="11.5" fill="#1c1c1c">zero-to-sglang</text>
-<rect x="324.6" y="422" width="188.3" height="28" rx="14" fill="#ffffff" stroke="#d9730d" stroke-opacity="0.45"/>
-<circle cx="339.6" cy="436.0" r="7.5" fill="#d9730d" fill-opacity="0.16"/>
-<text x="339.6" y="439.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#d9730d">7</text>
-<text x="352.6" y="440.2" font-size="11.5" fill="#1c1c1c">Infinitensor 冬令营 2025</text>
-<rect x="520.9" y="422" width="160.2" height="28" rx="14" fill="#ffffff" stroke="#d9730d" stroke-opacity="0.45"/>
-<circle cx="535.9" cy="436.0" r="7.5" fill="#d9730d" fill-opacity="0.16"/>
-<text x="535.9" y="439.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#d9730d">8</text>
-<text x="548.9" y="440.2" font-size="11.5" fill="#1c1c1c">Infra Seminars 2026</text>
-<rect x="689.1" y="422" width="78.0" height="28" rx="14" fill="#ffffff" stroke="#d9730d" stroke-opacity="0.45"/>
-<circle cx="704.1" cy="436.0" r="7.5" fill="#d9730d" fill-opacity="0.16"/>
-<text x="704.1" y="439.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#d9730d">9</text>
-<text x="717.1" y="440.2" font-size="11.5" fill="#1c1c1c">AIPerf</text>
-<circle cx="31" cy="490.0" r="3.5" fill="#cf222e"/>
-<text x="42" y="494.5" font-size="12.5" font-weight="600" fill="#1c1c1c">GPU Kernel 与性能</text>
-<rect x="188.0" y="476" width="179.2" height="28" rx="14" fill="#ffffff" stroke="#cf222e" stroke-opacity="0.45"/>
-<circle cx="203.0" cy="490.0" r="7.5" fill="#cf222e" fill-opacity="0.16"/>
-<text x="203.0" y="493.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#cf222e">1</text>
-<text x="216.0" y="494.2" font-size="11.5" fill="#1c1c1c">CUDA Programming Guide</text>
-<rect x="375.1" y="476" width="179.2" height="28" rx="14" fill="#ffffff" stroke="#cf222e" stroke-opacity="0.45"/>
-<circle cx="390.1" cy="490.0" r="7.5" fill="#cf222e" fill-opacity="0.16"/>
-<text x="390.1" y="493.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#cf222e">2</text>
-<text x="403.1" y="494.2" font-size="11.5" fill="#1c1c1c">Modern GPU Programming</text>
-<rect x="562.3" y="476" width="147.5" height="28" rx="14" fill="#ffffff" stroke="#cf222e" stroke-opacity="0.45"/>
-<circle cx="577.3" cy="490.0" r="7.5" fill="#cf222e" fill-opacity="0.16"/>
-<text x="577.3" y="493.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#cf222e">3</text>
-<text x="590.3" y="494.2" font-size="11.5" fill="#1c1c1c">Compiler Explorer</text>
-<circle cx="31" cy="544.0" r="3.5" fill="#1a7f64"/>
-<text x="42" y="548.5" font-size="12.5" font-weight="600" fill="#1c1c1c">微调与工程实践</text>
-<rect x="188.0" y="530" width="177.4" height="28" rx="14" fill="#ffffff" stroke="#1a7f64" stroke-opacity="0.45"/>
-<circle cx="203.0" cy="544.0" r="7.5" fill="#1a7f64" fill-opacity="0.16"/>
-<text x="203.0" y="547.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1a7f64">1</text>
-<text x="216.0" y="548.2" font-size="11.5" fill="#1c1c1c">self-llm 大模型食用指南</text>
-<rect x="373.4" y="530" width="161.9" height="28" rx="14" fill="#ffffff" stroke="#1a7f64" stroke-opacity="0.45"/>
-<circle cx="388.4" cy="544.0" r="7.5" fill="#1a7f64" fill-opacity="0.16"/>
-<text x="388.4" y="547.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1a7f64">2</text>
-<text x="401.4" y="548.2" font-size="11.5" fill="#1c1c1c">Unsloth LLM 微调指南</text>
-<rect x="543.3" y="530" width="168.2" height="28" rx="14" fill="#ffffff" stroke="#1a7f64" stroke-opacity="0.45"/>
-<circle cx="558.3" cy="544.0" r="7.5" fill="#1a7f64" fill-opacity="0.16"/>
-<text x="558.3" y="547.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1a7f64">3</text>
-<text x="571.3" y="548.2" font-size="11.5" fill="#1c1c1c">LlamaFactory 微调框架</text>
-<rect x="188.0" y="568" width="165.9" height="28" rx="14" fill="#ffffff" stroke="#1a7f64" stroke-opacity="0.45"/>
+<text x="203.0" y="439.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#d9730d">1</text>
+<text x="216.0" y="440.2" font-size="11.5" fill="#1c1c1c">大模型推理系统入门</text>
+<rect x="339.5" y="422" width="179.2" height="28" rx="14" fill="#ffffff" stroke="#d9730d" stroke-opacity="0.45"/>
+<circle cx="354.5" cy="436.0" r="7.5" fill="#d9730d" fill-opacity="0.16"/>
+<text x="354.5" y="439.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#d9730d">2</text>
+<text x="367.5" y="440.2" font-size="11.5" fill="#1c1c1c">LLM Inference Handbook</text>
+<rect x="526.6" y="422" width="117.6" height="28" rx="14" fill="#ffffff" stroke="#d9730d" stroke-opacity="0.45"/>
+<circle cx="541.6" cy="436.0" r="7.5" fill="#d9730d" fill-opacity="0.16"/>
+<text x="541.6" y="439.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#d9730d">3</text>
+<text x="554.6" y="440.2" font-size="11.5" fill="#1c1c1c">vLLM 中文文档</text>
+<rect x="652.3" y="422" width="96.9" height="28" rx="14" fill="#ffffff" stroke="#d9730d" stroke-opacity="0.45"/>
+<circle cx="667.3" cy="436.0" r="7.5" fill="#d9730d" fill-opacity="0.16"/>
+<text x="667.3" y="439.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#d9730d">4</text>
+<text x="680.3" y="440.2" font-size="11.5" fill="#1c1c1c">nano-vllm</text>
+<rect x="757.2" y="422" width="109.6" height="28" rx="14" fill="#ffffff" stroke="#d9730d" stroke-opacity="0.45"/>
+<circle cx="772.2" cy="436.0" r="7.5" fill="#d9730d" fill-opacity="0.16"/>
+<text x="772.2" y="439.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#d9730d">5</text>
+<text x="785.2" y="440.2" font-size="11.5" fill="#1c1c1c">mini-sglang</text>
+<rect x="188.0" y="460" width="128.6" height="28" rx="14" fill="#ffffff" stroke="#d9730d" stroke-opacity="0.45"/>
+<circle cx="203.0" cy="474.0" r="7.5" fill="#d9730d" fill-opacity="0.16"/>
+<text x="203.0" y="477.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#d9730d">6</text>
+<text x="216.0" y="478.2" font-size="11.5" fill="#1c1c1c">zero-to-sglang</text>
+<rect x="324.6" y="460" width="188.3" height="28" rx="14" fill="#ffffff" stroke="#d9730d" stroke-opacity="0.45"/>
+<circle cx="339.6" cy="474.0" r="7.5" fill="#d9730d" fill-opacity="0.16"/>
+<text x="339.6" y="477.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#d9730d">7</text>
+<text x="352.6" y="478.2" font-size="11.5" fill="#1c1c1c">Infinitensor 冬令营 2025</text>
+<rect x="520.9" y="460" width="160.2" height="28" rx="14" fill="#ffffff" stroke="#d9730d" stroke-opacity="0.45"/>
+<circle cx="535.9" cy="474.0" r="7.5" fill="#d9730d" fill-opacity="0.16"/>
+<text x="535.9" y="477.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#d9730d">8</text>
+<text x="548.9" y="478.2" font-size="11.5" fill="#1c1c1c">Infra Seminars 2026</text>
+<rect x="689.1" y="460" width="78.0" height="28" rx="14" fill="#ffffff" stroke="#d9730d" stroke-opacity="0.45"/>
+<circle cx="704.1" cy="474.0" r="7.5" fill="#d9730d" fill-opacity="0.16"/>
+<text x="704.1" y="477.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#d9730d">9</text>
+<text x="717.1" y="478.2" font-size="11.5" fill="#1c1c1c">AIPerf</text>
+<circle cx="31" cy="528.0" r="3.5" fill="#cf222e"/>
+<text x="42" y="532.5" font-size="12.5" font-weight="600" fill="#1c1c1c">GPU Kernel 与性能</text>
+<rect x="188.0" y="514" width="179.2" height="28" rx="14" fill="#ffffff" stroke="#cf222e" stroke-opacity="0.45"/>
+<circle cx="203.0" cy="528.0" r="7.5" fill="#cf222e" fill-opacity="0.16"/>
+<text x="203.0" y="531.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#cf222e">1</text>
+<text x="216.0" y="532.2" font-size="11.5" fill="#1c1c1c">CUDA Programming Guide</text>
+<rect x="375.1" y="514" width="179.2" height="28" rx="14" fill="#ffffff" stroke="#cf222e" stroke-opacity="0.45"/>
+<circle cx="390.1" cy="528.0" r="7.5" fill="#cf222e" fill-opacity="0.16"/>
+<text x="390.1" y="531.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#cf222e">2</text>
+<text x="403.1" y="532.2" font-size="11.5" fill="#1c1c1c">Modern GPU Programming</text>
+<rect x="562.3" y="514" width="147.5" height="28" rx="14" fill="#ffffff" stroke="#cf222e" stroke-opacity="0.45"/>
+<circle cx="577.3" cy="528.0" r="7.5" fill="#cf222e" fill-opacity="0.16"/>
+<text x="577.3" y="531.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#cf222e">3</text>
+<text x="590.3" y="532.2" font-size="11.5" fill="#1c1c1c">Compiler Explorer</text>
+<circle cx="31" cy="582.0" r="3.5" fill="#1a7f64"/>
+<text x="42" y="586.5" font-size="12.5" font-weight="600" fill="#1c1c1c">微调与工程实践</text>
+<rect x="188.0" y="568" width="177.4" height="28" rx="14" fill="#ffffff" stroke="#1a7f64" stroke-opacity="0.45"/>
 <circle cx="203.0" cy="582.0" r="7.5" fill="#1a7f64" fill-opacity="0.16"/>
-<text x="203.0" y="585.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1a7f64">4</text>
-<text x="216.0" y="586.2" font-size="11.5" fill="#1c1c1c">ms-swift 微调部署框架</text>
-<rect x="361.9" y="568" width="160.2" height="28" rx="14" fill="#ffffff" stroke="#1a7f64" stroke-opacity="0.45"/>
-<circle cx="376.9" cy="582.0" r="7.5" fill="#1a7f64" fill-opacity="0.16"/>
-<text x="376.9" y="585.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1a7f64">5</text>
-<text x="389.9" y="586.2" font-size="11.5" fill="#1c1c1c">ModelScope Notebook</text>
-<rect x="530.1" y="568" width="190.1" height="28" rx="14" fill="#ffffff" stroke="#1a7f64" stroke-opacity="0.45"/>
-<circle cx="545.1" cy="582.0" r="7.5" fill="#1a7f64" fill-opacity="0.16"/>
-<text x="545.1" y="585.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1a7f64">6</text>
-<text x="558.1" y="586.2" font-size="11.5" fill="#1c1c1c">CanIRun.ai 硬件兼容性检测</text>
-<circle cx="31" cy="636.0" r="3.5" fill="#bf3989"/>
-<text x="42" y="640.5" font-size="12.5" font-weight="600" fill="#1c1c1c">Agent</text>
-<rect x="188.0" y="622" width="142.9" height="28" rx="14" fill="#ffffff" stroke="#bf3989" stroke-opacity="0.45"/>
-<circle cx="203.0" cy="636.0" r="7.5" fill="#bf3989" fill-opacity="0.16"/>
-<text x="203.0" y="639.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#bf3989">1</text>
-<text x="216.0" y="640.2" font-size="11.5" fill="#1c1c1c">深入理解 AI Agent</text>
-<rect x="338.9" y="622" width="153.9" height="28" rx="14" fill="#ffffff" stroke="#bf3989" stroke-opacity="0.45"/>
-<circle cx="353.9" cy="636.0" r="7.5" fill="#bf3989" fill-opacity="0.16"/>
-<text x="353.9" y="639.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#bf3989">2</text>
-<text x="366.9" y="640.2" font-size="11.5" fill="#1c1c1c">Agent-Learning-Hub</text>
-<circle cx="31" cy="690.0" r="3.5" fill="#8b5cf6"/>
-<text x="42" y="694.5" font-size="12.5" font-weight="600" fill="#1c1c1c">工具与可视化</text>
-<rect x="188.0" y="676" width="202.7" height="28" rx="14" fill="#ffffff" stroke="#8b5cf6" stroke-opacity="0.45"/>
-<circle cx="203.0" cy="690.0" r="7.5" fill="#8b5cf6" fill-opacity="0.16"/>
-<text x="203.0" y="693.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#8b5cf6">1</text>
-<text x="216.0" y="694.2" font-size="11.5" fill="#1c1c1c">TikTokenizer 可视化交互工具</text>
-<rect x="398.7" y="676" width="147.5" height="28" rx="14" fill="#ffffff" stroke="#8b5cf6" stroke-opacity="0.45"/>
-<circle cx="413.7" cy="690.0" r="7.5" fill="#8b5cf6" fill-opacity="0.16"/>
-<text x="413.7" y="693.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#8b5cf6">2</text>
-<text x="426.7" y="694.2" font-size="11.5" fill="#1c1c1c">LLM Visualization</text>
-<rect x="554.2" y="676" width="183.8" height="28" rx="14" fill="#ffffff" stroke="#8b5cf6" stroke-opacity="0.45"/>
-<circle cx="569.2" cy="690.0" r="7.5" fill="#8b5cf6" fill-opacity="0.16"/>
-<text x="569.2" y="693.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#8b5cf6">3</text>
-<text x="582.2" y="694.2" font-size="11.5" fill="#1c1c1c">InferFlux 推理系统可视化</text>
-<rect x="746.0" y="676" width="109.6" height="28" rx="14" fill="#ffffff" stroke="#8b5cf6" stroke-opacity="0.45"/>
-<circle cx="761.0" cy="690.0" r="7.5" fill="#8b5cf6" fill-opacity="0.16"/>
-<text x="761.0" y="693.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#8b5cf6">4</text>
-<text x="774.0" y="694.2" font-size="11.5" fill="#1c1c1c">Open Design</text>
-<rect x="188.0" y="714" width="173.4" height="28" rx="14" fill="#ffffff" stroke="#8b5cf6" stroke-opacity="0.45"/>
+<text x="203.0" y="585.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1a7f64">1</text>
+<text x="216.0" y="586.2" font-size="11.5" fill="#1c1c1c">self-llm 大模型食用指南</text>
+<rect x="373.4" y="568" width="161.9" height="28" rx="14" fill="#ffffff" stroke="#1a7f64" stroke-opacity="0.45"/>
+<circle cx="388.4" cy="582.0" r="7.5" fill="#1a7f64" fill-opacity="0.16"/>
+<text x="388.4" y="585.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1a7f64">2</text>
+<text x="401.4" y="586.2" font-size="11.5" fill="#1c1c1c">Unsloth LLM 微调指南</text>
+<rect x="543.3" y="568" width="168.2" height="28" rx="14" fill="#ffffff" stroke="#1a7f64" stroke-opacity="0.45"/>
+<circle cx="558.3" cy="582.0" r="7.5" fill="#1a7f64" fill-opacity="0.16"/>
+<text x="558.3" y="585.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1a7f64">3</text>
+<text x="571.3" y="586.2" font-size="11.5" fill="#1c1c1c">LlamaFactory 微调框架</text>
+<rect x="188.0" y="606" width="165.9" height="28" rx="14" fill="#ffffff" stroke="#1a7f64" stroke-opacity="0.45"/>
+<circle cx="203.0" cy="620.0" r="7.5" fill="#1a7f64" fill-opacity="0.16"/>
+<text x="203.0" y="623.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1a7f64">4</text>
+<text x="216.0" y="624.2" font-size="11.5" fill="#1c1c1c">ms-swift 微调部署框架</text>
+<rect x="361.9" y="606" width="160.2" height="28" rx="14" fill="#ffffff" stroke="#1a7f64" stroke-opacity="0.45"/>
+<circle cx="376.9" cy="620.0" r="7.5" fill="#1a7f64" fill-opacity="0.16"/>
+<text x="376.9" y="623.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1a7f64">5</text>
+<text x="389.9" y="624.2" font-size="11.5" fill="#1c1c1c">ModelScope Notebook</text>
+<rect x="530.1" y="606" width="190.1" height="28" rx="14" fill="#ffffff" stroke="#1a7f64" stroke-opacity="0.45"/>
+<circle cx="545.1" cy="620.0" r="7.5" fill="#1a7f64" fill-opacity="0.16"/>
+<text x="545.1" y="623.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1a7f64">6</text>
+<text x="558.1" y="624.2" font-size="11.5" fill="#1c1c1c">CanIRun.ai 硬件兼容性检测</text>
+<circle cx="31" cy="674.0" r="3.5" fill="#bf3989"/>
+<text x="42" y="678.5" font-size="12.5" font-weight="600" fill="#1c1c1c">Agent</text>
+<rect x="188.0" y="660" width="142.9" height="28" rx="14" fill="#ffffff" stroke="#bf3989" stroke-opacity="0.45"/>
+<circle cx="203.0" cy="674.0" r="7.5" fill="#bf3989" fill-opacity="0.16"/>
+<text x="203.0" y="677.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#bf3989">1</text>
+<text x="216.0" y="678.2" font-size="11.5" fill="#1c1c1c">深入理解 AI Agent</text>
+<rect x="338.9" y="660" width="153.9" height="28" rx="14" fill="#ffffff" stroke="#bf3989" stroke-opacity="0.45"/>
+<circle cx="353.9" cy="674.0" r="7.5" fill="#bf3989" fill-opacity="0.16"/>
+<text x="353.9" y="677.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#bf3989">2</text>
+<text x="366.9" y="678.2" font-size="11.5" fill="#1c1c1c">Agent-Learning-Hub</text>
+<rect x="500.8" y="660" width="141.2" height="28" rx="14" fill="#ffffff" stroke="#bf3989" stroke-opacity="0.45"/>
+<circle cx="515.8" cy="674.0" r="7.5" fill="#bf3989" fill-opacity="0.16"/>
+<text x="515.8" y="677.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#bf3989">3</text>
+<text x="528.8" y="678.2" font-size="11.5" fill="#1c1c1c">CS2680 (Harvard)</text>
+<circle cx="31" cy="728.0" r="3.5" fill="#8b5cf6"/>
+<text x="42" y="732.5" font-size="12.5" font-weight="600" fill="#1c1c1c">工具与可视化</text>
+<rect x="188.0" y="714" width="202.7" height="28" rx="14" fill="#ffffff" stroke="#8b5cf6" stroke-opacity="0.45"/>
 <circle cx="203.0" cy="728.0" r="7.5" fill="#8b5cf6" fill-opacity="0.16"/>
-<text x="203.0" y="731.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#8b5cf6">5</text>
-<text x="216.0" y="732.2" font-size="11.5" fill="#1c1c1c">GPT Image 2 提示词合集</text>
-<text x="26" y="780" font-size="11.5" fill="#8f8f8f">完整索引：0-Resources/0-Index.md　·　在线版：70asunflower.github.io/ai-learning-journey</text>
+<text x="203.0" y="731.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#8b5cf6">1</text>
+<text x="216.0" y="732.2" font-size="11.5" fill="#1c1c1c">TikTokenizer 可视化交互工具</text>
+<rect x="398.7" y="714" width="147.5" height="28" rx="14" fill="#ffffff" stroke="#8b5cf6" stroke-opacity="0.45"/>
+<circle cx="413.7" cy="728.0" r="7.5" fill="#8b5cf6" fill-opacity="0.16"/>
+<text x="413.7" y="731.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#8b5cf6">2</text>
+<text x="426.7" y="732.2" font-size="11.5" fill="#1c1c1c">LLM Visualization</text>
+<rect x="554.2" y="714" width="183.8" height="28" rx="14" fill="#ffffff" stroke="#8b5cf6" stroke-opacity="0.45"/>
+<circle cx="569.2" cy="728.0" r="7.5" fill="#8b5cf6" fill-opacity="0.16"/>
+<text x="569.2" y="731.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#8b5cf6">3</text>
+<text x="582.2" y="732.2" font-size="11.5" fill="#1c1c1c">InferFlux 推理系统可视化</text>
+<rect x="746.0" y="714" width="109.6" height="28" rx="14" fill="#ffffff" stroke="#8b5cf6" stroke-opacity="0.45"/>
+<circle cx="761.0" cy="728.0" r="7.5" fill="#8b5cf6" fill-opacity="0.16"/>
+<text x="761.0" y="731.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#8b5cf6">4</text>
+<text x="774.0" y="732.2" font-size="11.5" fill="#1c1c1c">Open Design</text>
+<rect x="188.0" y="752" width="173.4" height="28" rx="14" fill="#ffffff" stroke="#8b5cf6" stroke-opacity="0.45"/>
+<circle cx="203.0" cy="766.0" r="7.5" fill="#8b5cf6" fill-opacity="0.16"/>
+<text x="203.0" y="769.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#8b5cf6">5</text>
+<text x="216.0" y="770.2" font-size="11.5" fill="#1c1c1c">GPT Image 2 提示词合集</text>
+<text x="26" y="818" font-size="11.5" fill="#8f8f8f">完整索引：0-Resources/0-Index.md　·　在线版：70asunflower.github.io/ai-learning-journey</text>
 </svg>

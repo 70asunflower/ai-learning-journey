@@ -33,6 +33,8 @@ Quality tutorials, blog posts, and video courses.
 | [Diy-LLM (Datawhale)](datawhale-diy-llm.md) | CS336 中文本土化实现课：16 章理论 + 6 个渐进代码作业，从手搓 tokenizer 到 GRPO | 2026-10-30 |
 | [zero-to-sglang (Datawhale × RadixArk)](zero-to-sglang.md) | Datawhale×RadixArk 联合出品推理引擎课：概念→手搓 mini-sglang→读 SGLang 源码→提 PR，中英双语 | 2026-11-10 |
 | [AI Infra 大话西游 (Ringi)](ai-infra-odyssey.md) | 大厂工程师 Ringi 的 AI Infra 全栈专栏：9 卷 44 讲 + 5 个 Capstone，三账本/算子/GPU 互联/分布式训练/推理/云原生 | 2026-11-21 |
+| [AI Infra 开源项目清单 (小红书 linsq)](xhs-ai-infra-projects.md) | 小红书 linsq 整理的 AI Infra 开源项目导航：openmlsys/MLC 入门、FlashInfer、Marlin/DeepGEMM 量化算子与通信重叠 | 2026-12-07 |
+| [CS2680 Modern AI Systems (Harvard)](cs2680-harvard.md) | Harvard 2026 秋研究生课：从 Agent Loop/上下文工程一路拆到 vLLM 式 Serving、KV Cache、投机解码与调度 | 2026-12-07 |
 <!-- BUILD:TABLE:END -->
 
 ---
